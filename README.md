@@ -1,93 +1,37 @@
 # Raphael Okenyi
 
-Backend & Fullstack Engineer focused on scalable web platforms, data systems, automation, and product infrastructure.
+**Backend & Fullstack Engineer** building scalable web platforms, data systems, automation, and product infrastructure.
 
-I build production-grade applications across backend systems, crawling infrastructure, admin platforms, payment systems, analytics, and modern frontend experiences.
+I work primarily with **Node.js/TypeScript**, building backend services, APIs, data pipelines, crawling systems, and production infrastructure.
 
----
+### What I Work With
 
-## About Me
+**Backend:** Node.js · TypeScript · Express · GraphQL · Prisma · MongoDB · PostgreSQL · Redis · BullMQ
 
-- Based in Lagos, Nigeria
-- Building platforms around fintech, intelligent commerce, data aggregation, and automation
-- Strong focus on backend architecture and infrastructure
-- Interested in distributed systems, AI-assisted tooling, and scalable product engineering
+**Frontend:** React · Next.js · TypeScript · TailwindCSS · TanStack Query
 
----
+**Infrastructure:** Docker · Linux · GitHub Actions · Cloudflare · Vercel · VPS · PM2
 
-## Current Focus
+**Data & Automation:** Puppeteer · Cheerio · Web Crawling · Data Extraction · Normalization Pipelines
 
-- Distributed web crawling systems
-- Data aggregation and normalization pipelines
-- GraphQL + Prisma backend architecture
-- Dockerized services and deployment workflows
-- Redis queues and background workers
-- AI-powered developer tooling
+### Currently Exploring
 
----
+Recommendation Systems · AI · Automation · Distributed Systems · Data Infrastructure
 
-## Tech Stack
+### Connect
 
-### Backend
-- Node.js/ts
--  Express.js/ts
-- GraphQL
-- Prisma ORM
-- MongoDB
-- PostgreSQL
-- MySQL
-- Redis
-- BullMQ
+[GitHub](https://github.com/rafszn) · [LinkedIn](https://linkedin.com/in/raphael-okenyi) · [Email](mailto:rafaelokenyi@gmail.com)
 
-### Frontend
-- React
-- Next.js
-- TypeScript
-- TailwindCSS
-- TanStack Query
-- Axios
+### GitHub Stats
 
-### Infrastructure & DevOps
-- Docker
-- GitHub Actions
-- Linux
-- Cloudflare
-- Vercel
-- VPS Deployment
-- PM2
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=rafszn&show_icons=true&hide=prs&title_color=3382ed&text_color=ffffff&icon_color=3382ed&bg_color=1c1917&hide_border=true" />
+</p>
 
-### Crawling & Automation
-- Puppeteer
-- Cheerio
-- Browser Automation
-- Data Extraction Pipelines
+<p>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rafszn&stroke=ffffff&background=1c1917&ring=3382ed&fire=3382ed&currStreakNum=ffffff&currStreakLabel=3382ed&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" />
+</p>
 
----
-
-## Philosophy
-
-I prefer building systems that are:
-- Scalable
-- Maintainable
-- Observable
-- Production-ready
-
-I care about architecture decisions, developer experience, and long-term system reliability, not just shipping features quickly.
-
----
-
-## Connect
-
-- GitHub: https://github.com/rafszn
-- LinkedIn: https://linkedin.com/in/raphael-okenyi
-- Email: rafaelokenyi@gmail.com
-
-### Badges
-
-<b>My GitHub Stats</b>
-
-<a href="http://www.github.com/rafszn"><img src="https://github-readme-stats.vercel.app/api?username=rafszn&show_icons=true&hide=prs,&title_color=3382ed&text_color=ffffff&icon_color=3382ed&bg_color=1c1917&hide_border=true&show_icons=true" alt="rafszn's GitHub stats" /></a>
-
-<a href="http://www.github.com/rafszn"><img src="https://github-readme-streak-stats.herokuapp.com/?user=rafszn&stroke=ffffff&background=1c1917&ring=3382ed&fire=3382ed&currStreakNum=ffffff&currStreakLabel=3382ed&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=tru" /></a>
-
-<a href="https://github.com/rafszn" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafszn&langs_count=10&title_color=3382ed&text_color=ffffff&icon_color=3382ed&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafszn&langs_count=10&title_color=3382ed&text_color=ffffff&icon_color=3382ed&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20Languages" />
+</p>
