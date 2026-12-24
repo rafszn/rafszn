@@ -6,7 +6,7 @@ I work primarily with **Node.js/TypeScript**, building backend services, APIs, d
 
 ### What I Work With
 
-**Backend:** Node.js · TypeScript · Express · GraphQL · Prisma · MongoDB · PostgreSQL · Redis · BullMQ
+**Backend:** Node.js · TypeScript · Express · GraphQL · Prisma · MongoDB · PostgreSQL · Redis · BullMQ · RabbitMQ 
 
 **Frontend:** React · Next.js · TypeScript · TailwindCSS · TanStack Query
 
